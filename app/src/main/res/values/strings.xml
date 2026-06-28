@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TaskViewDemo</string>
+    <string name="main_title">RemoteCarTaskView Demo</string>
+    <string name="waiting_for_task_view">Waiting for RemoteCarTaskView initialization...</string>
+    <string name="relaunch_embedded_activity">Relaunch EmbeddedActivity</string>
+    <string name="embedded_title">EmbeddedActivity</string>
+    <string name="embedded_size_format">Current embedded size: %1$d x %2$d px</string>
+    <string name="edit_text_hint">Tap here and type</string>
+    <string name="resizable_content">This content follows the RemoteCarTaskView height.</string>
+</resources>
